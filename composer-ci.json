@@ -28,16 +28,6 @@
       "Msstc4Symfony\\MetricsBridgeProfiling\\Test\\": "tests/"
     }
   },
-  "repositories": [
-    {
-      "type": "vcs",
-      "url": "https://github.com/msstc4symfony/metrics-bundle"
-    },
-    {
-      "type": "vcs",
-      "url": "https://github.com/msstc4symfony/profiling-bundle"
-    }
-  ],
   "require": {
     "php": ">=8.2",
     "composer-runtime-api": ">=2.2",

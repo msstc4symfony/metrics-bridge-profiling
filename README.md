@@ -29,9 +29,6 @@ Symfony 8.x needs PHP 8.4; on PHP 8.2 and 8.3 Composer installs Symfony 7.4.
 ## Installation
 
 ```sh
-composer config repositories.msstc4symfony-metrics vcs https://github.com/msstc4symfony/metrics-bundle
-composer config repositories.msstc4symfony-profiling vcs https://github.com/msstc4symfony/profiling-bundle
-composer config repositories.msstc4symfony-metrics-bridge-profiling vcs https://github.com/msstc4symfony/metrics-bridge-profiling
 composer require msstc4symfony/metrics-bridge-profiling
 ```
 
@@ -63,7 +60,7 @@ A metric the recorder cannot write is logged to metrics-bundle's `metrics_bundle
 
 ## Local development
 
-`composer-ci.json` installs metrics-bundle and profiling-bundle from their GitHub repositories.
+`composer-ci.json` installs metrics-bundle and profiling-bundle.
 
 ```sh
 COMPOSER=composer-ci.json composer install
