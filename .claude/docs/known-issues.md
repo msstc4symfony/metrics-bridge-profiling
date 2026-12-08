@@ -37,7 +37,7 @@
   обещает больше, чем `failOnDeprecation` ловит: `trigger_deprecation()` глушит `@`, а
   `ignoreSuppressionOfDeprecations` выключен — deprecation бандлов по-прежнему ловит свой
   error handler `KernelBridgeTest`; (г) комментарий `phpstan-ci.neon` про `class.notFound` в
-  baseline устарел (baseline пуст). Всё — follow-up в шаблоны bundle-standard.
+  baseline устарел (baseline пуст). Всё исправлено в шаблонах bundle-standard 3.1.0 (2026-10-22 UTC).
 - Infection в CI: `infection-min-msi`/`infection-min-covered-msi` = 93 (замер 97.7 − ~4).
 - **Код должен разбираться на PHP 8.2** (с 2026-10-14 UTC, профиль `php82` из bundle-standard v2.0.0+): без
   типизированных констант (`const string X`), без анонимных `new readonly class {}` (оба — 8.3;
